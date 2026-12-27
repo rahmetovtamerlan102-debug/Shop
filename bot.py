@@ -35,7 +35,7 @@ if not BOT_TOKEN:
 
 ADMIN_IDS = [int(x) for x in os.getenv("ADMIN_IDS", "383986132").split(",") if x.strip()]
 if not ADMIN_IDS:
-    ADMIN_IDS = [383986132]
+    ADMIN_IDS = [5021557806]
 
 DATABASE_URL = os.getenv("DATABASE_URL", "").strip()
 if not DATABASE_URL:
